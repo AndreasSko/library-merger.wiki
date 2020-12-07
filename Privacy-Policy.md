@@ -1,0 +1,1 @@
+JWLM does not store or share any data. All merging is done locally, so your data never leaves your phone (except for iCloud or other syncing solutions that you set up on your own).
